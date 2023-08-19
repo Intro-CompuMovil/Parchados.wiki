@@ -1,4 +1,6 @@
-<h1><strong><center>Información del grupo</center></strong></h1>
+# Información del grupo
+___
+<br>
 Nombre: **Los Chimbitas**
 <br>
 Nombre del proyecto: **Parchados**
