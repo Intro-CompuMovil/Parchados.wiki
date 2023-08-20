@@ -6,5 +6,13 @@
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
-amante del ping pong, la bici y cualquier deporte para reírme y pasar un buen rato con mis amigos
+Amante del ping pong, la bici y cualquier deporte para reírme y pasar un buen rato con mis amigos
+<hr>
+
+
+**David Fernando Pérez Medina**
+
+Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
+<br>
+Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda en compañía
 <hr>
