@@ -19,6 +19,7 @@ Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda en compa
 
 
 **Maria José Avellaneda Balambá**
+
 <img src="https://github.com/Intro-CompuMovil/Parchados/assets/110207786/8adedc1e-3a1a-4260-82ea-5e9335aa4b53" width="200"/>
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
