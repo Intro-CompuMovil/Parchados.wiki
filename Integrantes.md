@@ -16,3 +16,13 @@ Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente e
 <br>
 Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda en compañía
 <hr>
+
+
+**Maria José Avellaneda Balambá**
+![Foto](https://github.com/Intro-CompuMovil/Parchados/assets/110207786/8adedc1e-3a1a-4260-82ea-5e9335aa4b53)
+
+Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
+<br>
+Me encanta escuchar música, disfruto mucho ver series y pasar tiempo con mi familiaa
+<hr>
+
