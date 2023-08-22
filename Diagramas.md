@@ -1,4 +1,4 @@
-#User Story Map
+# User Story Map
 
 ![1](https://github.com/Intro-CompuMovil/Parchados/assets/110207786/2ac760ad-d275-4583-bb5e-be167c421790)
 ![2](https://github.com/Intro-CompuMovil/Parchados/assets/110207786/02f2cf4a-14b6-443b-9151-8aa0b889d6d3)
