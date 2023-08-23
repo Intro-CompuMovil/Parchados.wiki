@@ -27,3 +27,13 @@ Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente e
 Me encanta escuchar música, disfruto mucho ver series y pasar tiempo con mi familiaa
 <hr>
 
+
+<p align="center">
+**Stiven Ortiz Noreña**
+<img src="https://github.com/Intro-CompuMovil/Parchados/assets/79611062/9785e436-7aee-4022-b548-1c4ff9188bee" width="200"/>
+</p>
+
+Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre (2023-30).
+<br>
+Me encanta jugar videojuegos, escuchar música, disfruto mucho ver películas y pasar tiempo con mi familia y amigos
+<hr>
