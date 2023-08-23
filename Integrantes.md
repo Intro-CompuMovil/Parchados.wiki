@@ -39,6 +39,6 @@ Me encanta escuchar música, disfruto mucho ver series y pasar tiempo con mi fam
 </p>
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre (2023-30).
-<br>
+<br align="center">
 Me encanta jugar videojuegos, escuchar música, disfruto mucho ver películas y pasar tiempo con mi familia y amigos
 <hr>
