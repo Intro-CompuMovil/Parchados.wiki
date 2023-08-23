@@ -28,7 +28,7 @@ Me encanta escuchar música, disfruto mucho ver series y pasar tiempo con mi fam
 <hr>
 
 
-**Stiven Ortiz Noreña**
+## Stiven Ortiz Noreña
 
 <p align="center">
 <img src="https://github.com/Intro-CompuMovil/Parchados/assets/79611062/9785e436-7aee-4022-b548-1c4ff9188bee" width="400" height="400"/>
