@@ -4,7 +4,7 @@
 <img src="https://github.com/Intro-CompuMovil/Parchados/assets/103542486/c71f1f22-5399-4f54-92c8-796c7d5e1a7c" style="float: left;" align="center">
 </p>
 
-**Alejandro Uscátegui Torres**
+## Alejandro Uscátegui Torres
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
@@ -12,7 +12,7 @@ Amante del ping pong, la bici y cualquier deporte para reírme y pasar un buen r
 <hr>
 
 
-**David Fernando Pérez Medina**
+## David Fernando Pérez Medina
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
@@ -20,7 +20,7 @@ Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda en compa
 <hr>
 
 
-**Maria José Avellaneda Balambá**
+## Maria José Avellaneda Balambá
 
 <p align="center">
 <img src="https://github.com/Intro-CompuMovil/Parchados/assets/110207786/8adedc1e-3a1a-4260-82ea-5e9335aa4b53" width="200"/>
