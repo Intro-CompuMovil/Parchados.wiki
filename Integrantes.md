@@ -6,6 +6,10 @@
 
 ## Alejandro Uscátegui Torres
 
+![bro](https://github.com/Intro-CompuMovil/Parchados/assets/103542486/aed447a6-2759-4dc3-863f-fa271c7bd273)
+
+
+
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
 Amante del ping pong, la bici y cualquier deporte para reírme y pasar un buen rato con mis amigos
