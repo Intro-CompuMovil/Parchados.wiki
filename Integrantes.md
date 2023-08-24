@@ -18,6 +18,10 @@ Amante del ping pong, la bici y cualquier deporte para reírme y pasar un buen r
 
 ## David Fernando Pérez Medina
 
+<p align="center">
+<img src="https://github.com/Intro-CompuMovil/Parchados/assets/90224781/f8b2ceab-1f19-4c7c-8044-4cf1d564ffa7" style="float: left;" align="center">
+</p>
+
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
 Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda, en compañía
