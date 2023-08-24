@@ -6,8 +6,9 @@
 
 ## Alejandro Uscátegui Torres
 
-![bro](https://github.com/Intro-CompuMovil/Parchados/assets/103542486/aed447a6-2759-4dc3-863f-fa271c7bd273)
-
+<p align="center">
+<img src="https://github.com/Intro-CompuMovil/Parchados/assets/103542486/aed447a6-2759-4dc3-863f-fa271c7bd273" width="400">
+</p>
 
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
