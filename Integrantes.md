@@ -7,9 +7,8 @@
 ## Alejandro Uscátegui Torres
 
 <p align="center">
-<img src="https://github.com/Intro-CompuMovil/Parchados/assets/103542486/aed447a6-2759-4dc3-863f-fa271c7bd273" width="400">
+<img src="https://github.com/Intro-CompuMovil/Parchados/assets/103542486/545cf928-5802-4594-b3ae-b55c234183d4" width="400">
 </p>
-
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
@@ -21,7 +20,7 @@ Amante del ping pong, la bici y cualquier deporte para reírme y pasar un buen r
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
-Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda en compañía
+Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda, en compañía
 <hr>
 
 
@@ -33,7 +32,7 @@ Me gusta nadar, hacer ejercicio, comer y dormir, y siempre que se pueda en compa
 
 Estudiante de ingeniería de sistemas de la universidad Javeriana, actualmente en sexto semestre.
 <br>
-Me encanta escuchar música, disfruto mucho ver series y pasar tiempo con mi familiaa
+Me encanta escuchar música, disfruto mucho ver series y pasar tiempo con mi familia, además, soy k-poper.
 <hr>
 
 
